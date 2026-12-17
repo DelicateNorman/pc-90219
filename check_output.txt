@@ -1,0 +1,18 @@
+PC-90219 has no platform checking program. Independent local checks only.
+
+$ python3 -B exact.py
+d 2 Gram: t2/5 - 1/20 t2/20 + t3/15 - 1/60 spectra [[1/10, 1/5], [1/10]] grid 64
+mean deficit 11/320 retained fraction 25/54 purity deficit 125/2916 variance 11/375
+filter cost 5/3 joint base 5875/15552 threshold 7/16
+integer tails, k=1..200 OK
+d 3 Gram: t2/10 - 1/90 13*t2/462 + 6*t3/385 - 23/6930 spectra [[1/30, 2/33], [1/84, 1/30]] grid 201
+mean deficit 1331/81000 retained fraction 25/48 purity deficit 125/1152 variance 11/1000
+filter cost 11/8 joint base 22627/41472 threshold 3/5
+integer tails, k=1..200 OK
+lengths 2..512 and 24570 subsets through L=96 OK
+
+$ OPENBLAS_NUM_THREADS=1 python3 -B wires.py
+wire order and norms d 2 layers 224 max forced targets 2
+wire order and norms d 3 layers 80 max forced targets 1
+ball law d 2 draws 24000 CDF / conditional leakage OK; doubled exponent excluded
+ball law d 3 draws 24000 CDF / conditional leakage OK; doubled exponent excluded
